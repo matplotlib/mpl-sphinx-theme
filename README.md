@@ -86,3 +86,12 @@ Update the required `mpl-sphinx-theme` version in the following files:
 - [matplotlib/mpl-third-party](https://github.com/matplotlib/mpl-third-party): docs/requirements.txt
 - [matplotlib/governance](https://github.com/matplotlib/governance): requirements-doc.txt
 - [matplotlib/mpl-gui](https://github.com/matplotlib/mpl-gui): requirements-doc.txt
+
+To change the default GitHub icon destination while keeping the other default
+icons, add this to `conf.py`:
+
+```python
+html_theme_options = {"github_url": "https://github.com/matplotlib/pytest-mpl"}
+```
+
+If you provide `icon_links`, that list takes precedence.
